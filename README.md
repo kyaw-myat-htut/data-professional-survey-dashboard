@@ -26,8 +26,8 @@ An interactive Power BI dashboard based on a survey of 630 data professionals an
 The data is self-reported. Salaries are estimated from the middle of each range (225k+ is counted as 225k), and some job groups are very small. The results should not be read as the whole industry.
 
 ## Files
-- `DataProfessionalSurveyProject.pbix`: the dashboard
-- `Power_BI_-_Final_Project.xlsx`: the raw survey data
+- `Data_Professional_Survey_Project.pbix`: the dashboard
+- `Data_Professional_Survey_Project.xlsx`: the raw survey data
 
 ## Tools
 Power BI, Power Query, Excel
